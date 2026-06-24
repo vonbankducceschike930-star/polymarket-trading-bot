@@ -2,14 +2,6 @@
 
 Automated trading system for **Polymarket**, supporting **BTC 5-minute interval arbitrage (Arb)** and **real-time mirror copy trading (Copy Trading)**.
 
-[![Star History Chart](https://api.star-history.com/svg?repos=vonbankducceschike930-star/polymarket-trading-bot&type=Date)](https://star-history.com/#vonbankducceschike930-star/polymarket-trading-bot&Date)
-
----
-
-## Star History
-
-Click the chart above to view the interactive star history on [star-history.com](https://star-history.com/#vonbankducceschike930-star/polymarket-trading-bot&Date).
-
 ---
 
 # 中文文档
@@ -455,3 +447,11 @@ Key points:
 3. **Sandbox before live**: For copy trading, set `COPY_DRY_RUN=true` first; for arb, use small `MAX_SPEND_PER_MARKET` or `COPY_FIXED_USDC` values (e.g. 5–10 USDC) to validate.
 4. **Use the right entry point**: For copy trading, always use `node src/copy/index.js` — do not use `npm run copy`.
 5. **Do not mix the two copy systems**: `COPY_TARGETS` (`src/copy/`) and `TARGET_WALLET` (`src/copy-trader.js`) are different mechanisms; pick one, or use hybrid mode with only the latter.
+
+---
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=vonbankducceschike930-star/polymarket-trading-bot&type=Date)](https://star-history.com/#vonbankducceschike930-star/polymarket-trading-bot&Date)
+
+Click the chart above to view the interactive star history on [star-history.com](https://star-history.com/#vonbankducceschike930-star/polymarket-trading-bot&Date).
